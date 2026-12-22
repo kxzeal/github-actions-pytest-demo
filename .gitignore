@@ -1,0 +1,5 @@
+.idea/
+docs/.idea/
+__pycache__/
+*.pyc
+site/
